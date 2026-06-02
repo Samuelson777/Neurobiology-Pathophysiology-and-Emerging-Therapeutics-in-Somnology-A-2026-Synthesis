@@ -16,7 +16,7 @@ This repository contains the manuscript and supplementary materials for our 2026
 
 * **Neurobiology:** Details the ascending arousal system and the sleep-wake "flip-flop" switch model.
 * **Evolution & Memory:** Examines the Synaptic Homeostasis Hypothesis (SHY) and unihemispheric slow-wave sleep adaptations.
-* **Neurotoxic Clearance:** Analyzes the glymphatic system's vital role in clearing amyloid-$\beta$, tau, and $\alpha$-synuclein during non-REM slow-wave sleep.  
+* **Neurotoxic Clearance:** Analyzes the glymphatic system's vital role in clearing amyloid-beta, tau, and $\alpha$-synuclein during non-REM slow-wave sleep.  
 * **Clinical Therapeutics:** Reviews the 2026 clinical landscape, including the efficacy of Dual Orexin Receptor Antagonists (DORAs) for insomnia , targeted orexin receptor 2 agonists (e.g., oveporexton) for narcolepsy , and Hypoglossal Nerve Stimulation for sleep apnea.  
 * **Economic Impact:** Discusses the immense financial toll of sleep deprivation, estimated to cost the U.S. economy up to $411 billion annually.
 
